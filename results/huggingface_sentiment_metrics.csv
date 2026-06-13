@@ -1,0 +1,2 @@
+Model,Dataset,Training Samples,Validation Samples,Test Samples,Accuracy,Precision,Recall,F1-score
+Fine-tuned DistilBERT,IMDb Test Sample,2400,600,1000,0.863,0.8461538461538461,0.8790983606557377,0.8623115577889447
